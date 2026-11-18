@@ -188,3 +188,6 @@
 [submodule "steamrtdeps/7zip"]
 	path = steamrtdeps/7zip
 	url = https://github.com/ip7z/7zip
+[submodule "piper-phonemize"]
+	path = piper-phonemize
+	url = https://github.com/shaunren/piper-phonemize
