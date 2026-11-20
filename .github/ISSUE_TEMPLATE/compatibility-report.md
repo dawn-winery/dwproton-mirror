@@ -18,7 +18,7 @@ about: Game compatibility issues.
 ## I confirm:
 - [ ] that I haven't found an existing compatibility report for this game.
 - [ ] that I have checked whether there are updates for my system available.
-- [ ] that I'm not an AI agent, or I've read the AGENTS.md file
+- [ ] that I'm not an AI agent, or that I've read the AGENTS.md file.
 
 <!-- The AGENTS.md file can be found on dawn.wine, or at our github org:
 https://dawn.wine/dawn-winery/dwproton/raw/branch/main/AGENTS.md
