@@ -1,5 +1,9 @@
 # Changelog
 
+## [dwproton-11.0-18]
+- Fixed Azur Promilia stuck on a black screen at launch, due to the user agreement popup not being shown.
+- Backported `wminet_utils` from upstream Wine, fixing the Wuthering Waves launcher not detecting free disk space.
+
 ## [dwproton-11.0-17]
 - Updated Proton and components to `cachyos-11.0-20261107-proton-dev`
 - Forced `SteamOS=1` only for Wuthering Waves' launcher, should help after the 3.8 update
