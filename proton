@@ -39,6 +39,9 @@ from ctypes import c_ssize_t
 from filelock import FileLock
 from random import randrange
 
+import dwfixes
+dwfixes.apply()
+
 import protonfixes
 
 #To enable debug logging, copy "user_settings.sample.py" to "user_settings.py"
