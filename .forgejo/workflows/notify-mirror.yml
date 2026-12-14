@@ -1,0 +1,27 @@
+name: Notify GitHub mirror
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Tag to report to the mirror (optional, e.g. dwproton-11.0-19)'
+        required: false
+        default: 'manual-test'
+
+jobs:
+  notify:
+    name: Trigger mirror workflow
+    runs-on: trixie
+    steps:
+      - name: Trigger mirror workflow
+        env:
+          GH_MIRROR_TOKEN: ${{ secrets.GH_MIRROR_TOKEN }}
+          RELEASE_TAG: ${{ github.event.release.tag_name || github.event.inputs.tag }}
+        run: |
+          curl -fsS -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${GH_MIRROR_TOKEN}" \
+            https://api.github.com/repos/dawn-winery/dwproton-mirror/dispatches \
+            -d "{\"event_type\":\"forgejo-release\",\"client_payload\":{\"tag\":\"${RELEASE_TAG}\"}}"
