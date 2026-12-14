@@ -49,7 +49,7 @@ import protonfixes
 import utilities
 
 
-CURRENT_PREFIX_VERSION="11.0-100"
+CURRENT_PREFIX_VERSION="dwproton-11.0-19"
 
 PFX="Proton: "
 ld_path_var = "LD_LIBRARY_PATH"
